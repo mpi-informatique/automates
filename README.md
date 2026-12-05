@@ -1,1 +1,1 @@
-# Exercices sur les automates
+# Exercices sur les automates et langages
